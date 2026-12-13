@@ -17,6 +17,7 @@ This file captures full project context for continuity across sessions and machi
 - **Visual + precise feedback**; text coach preferred over speech synthesis
 - Method of Loci (memory palace) for memorization
 - Pattern recognition training first, coding second
+- Hands-free voice sessions preferred for daily commute (30-45 min)
 
 ## What Has Been Built
 
@@ -96,6 +97,46 @@ python scripts/scan_course.py
 Checks nav/catalog/manifest links, outdated pattern/scenario counts in docs, curriculum HTML paths, and memory-movie coverage for all pattern IDs.
 
 ---
+
+## Progress Summary (as of 2026-12-14)
+
+All core algorithm patterns and supporting structures from the original 21-pattern course have been covered at the **concept + invariant + SCADA-mapping + counterexample/proof** level through voice deep-dives. The original gap list is closed. Course direction has shifted from rote template memorization to high-leverage mental models anchored in edge/cloud SCADA realities, real-time constraints, and AI-assisted coding verification.
+
+### Completed Modules (Voice Deep-Dive 2026-12-13 + prior)
+
+- Union-Find / Disjoint Set (incl. un-merge catch, rebuild patterns, union-by-rank)
+- Greedy vs DP-plus-prune (matroid axioms, dominance pruning, branch-and-bound)
+- State-space pruning (hard vs soft invariants)
+- Complexity axes (T-S-C-D-P mnemonic)
+- Out-of-order telemetry (sequence + from/to state)
+- Backpressure & flow control (DNP3, OPC UA, IEC 61850, IT protocols)
+- Divide and Conquer + Master Theorem
+- Shortest path (Dijkstra, Bellman-Ford, A*)
+- Topological sort (Kahn’s)
+- Minimum spanning tree (Kruskal + cut property)
+- Binary search, sliding window, FIR/IIR, monotonic stack
+- Prefix sums, segment trees, Fenwick trees
+- Trie (prefix tree)
+- Graph representation (adj list vs matrix)
+- String matching (KMP / LPS)
+- Backtracking
+- Bit manipulation (status words)
+- Concurrency primitives (mutex, priority inheritance vs ceiling)
+- BFS vs DFS (shape vs question, three-color cycle detection)
+
+### Design Preferences Locked In
+- Opportunistic rebuild on spare cycle budget + staleness alarms
+- Separate low-priority process for heavy work (double-buffer handoff)
+- Critical path stays deterministic; everything else degrades gracefully
+- Hands-free voice for commute sessions
+
+## Forward Plan (Next Sessions)
+
+1. **Pattern Recognition Drills** — Rapidly map real SCADA problems to the mental models above (spot the pattern, state the invariant, name the failure mode).
+2. **AI Verification Drills** — Review AI-generated code for complexity traps, missing invariants, race conditions, and resource blow-ups on edge hardware.
+3. **Systems Design & Staff-Level Trade-offs** — Architecture patterns, eventual consistency, observability, and technical leadership communication applied to Megapack / SCADA deployments.
+4. **Targeted Deep-Dives** — Any specific pattern the user wants to pressure-test with a concrete feeder, island, or telemetry scenario.
+5. **Course Content Updates** — Incrementally align HTML guides and CLI scenarios with the SCADA-anchored mental models (starting with high-leverage lenses).
 
 ## Session Log — 2026-12-13 (Voice Deep-Dive)
 
